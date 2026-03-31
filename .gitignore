@@ -1,0 +1,14 @@
+PUBLISHING.md
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+*.log
+*.bak
+*.swp
+.DS_Store
